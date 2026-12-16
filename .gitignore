@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+backend/vendor/
+
+# Build output
+frontend/build/
+backend/public/build/
+backend/public/hot
+
+# Environment files (keep the examples)
+.env
+.env.*
+!.env.example
+
+# Logs, databases, caches
+*.log
+*.sqlite
+*.sqlite-journal
+*.sqlite3
+*.sqlite*
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+backend/bootstrap/cache/*.php
+backend/storage/framework/views/*.php
+.phpunit.result.cache
+coverage/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

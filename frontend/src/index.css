@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { 
+  height: 100%; 
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-dark-900 text-white;
+  background: linear-gradient(135deg, #060707 0%, #0a0e0f 50%, #0e1517 100%);
+  min-height: 100vh;
+}
+
+.light body {
+  @apply bg-light-100 text-light-900;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-800;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-accent-main rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-accent-light;
+}
+
+/* Subtle glow effects */
+.neon-glow {
+  box-shadow: 0 0 5px currentColor, 0 0 10px currentColor;
+}
+
+.neon-text {
+  text-shadow: 0 0 3px currentColor;
+}
+
+/* Gradient text using the two colors */
+.gradient-text {
+  background: linear-gradient(45deg, #075056, #33cbd3, #16232);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Animated background using the two colors */
+.animated-bg {
+  background: linear-gradient(-45deg, #060707, #0a0e0f, #0e1517, #0a0e0f);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Button styles using the two-color palette */
+.btn-primary {
+  @apply bg-gradient-to-r from-accent-main to-accent-light text-white font-bold py-2 px-6 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg;
+}
+
+.btn-secondary {
+  @apply bg-dark-700 text-white border border-accent-main font-bold py-2 px-6 rounded-lg transition-all duration-300 hover:bg-accent-main hover:text-white;
+}
+
+/* Card styles using the two-color palette */
+.card {
+  @apply bg-dark-800 border border-dark-600 rounded-lg p-6 shadow-lg backdrop-blur-sm;
+}
+
+.light .card {
+  @apply bg-white border-light-300 shadow-md;
+}
+
+.card:hover {
+  @apply border-accent-main shadow-accent-main/20;
+}
+
+.light .card:hover {
+  @apply border-primary-400 shadow-primary-400/20;
+}
+
+
